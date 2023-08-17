@@ -1,0 +1,1 @@
+* [Initial specification](https://github.com/otus-group4/group4-project/wiki/Initial-specification)
